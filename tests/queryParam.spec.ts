@@ -3,9 +3,9 @@ import { test, expect, request } from "@playwright/test"
 test("GET Request along with Query param", async ({ request }) => {
     const response = await request.get("https://jsonplaceholder.typicode.com/posts/",
         {
-            params:{
+            params: {
 
-                id:'1'
+                id: '1'
 
             }
         }
